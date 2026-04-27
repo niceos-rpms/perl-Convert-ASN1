@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Convert-ASN1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Convert-ASN1",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Convert-ASN1"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.34-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a5f46e533a4f4b0fe5d4babb556080601b93b452503c5b94d612754b2ff23bb2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff07b3f605f116b356d171c101047ff096e9a013a8bdc1982617ce27e8f68c6b"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Convert-ASN1@0.34-1",
+      "type": "library",
+      "version": "0.34-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a628d7c9d390568fb76359975fa03f626ce57f10dc17980e8e3587d7713e4ee7"
+        }
+      ],
+      "name": "Convert-ASN1-0.34.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Convert-ASN1-0.34.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Convert-ASN1-0.34.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7236bb3b83bc3b076095ca7cf8fa008b9d18b59056ce0203cbdd8f9fdf6f54c9"
+        }
+      ],
+      "name": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Convert-ASN1/raw/rawhide/f/Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Convert-ASN1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Convert-ASN1",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Convert-ASN1"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.34-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a5f46e533a4f4b0fe5d4babb556080601b93b452503c5b94d612754b2ff23bb2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff07b3f605f116b356d171c101047ff096e9a013a8bdc1982617ce27e8f68c6b"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Convert-ASN1@0.34-1",
+      "type": "library",
+      "version": "0.34-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

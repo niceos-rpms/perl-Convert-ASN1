@@ -1,0 +1,139 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-convert-asn1:perl-convert-asn1:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Data::Dumper)",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Temp)",
+      "perl(IO::Socket)",
+      "perl(Math::BigInt) >= 1.997",
+      "perl(POSIX)",
+      "perl(Socket)",
+      "perl(Test::More) >= 0.90",
+      "perl(Time::Local)",
+      "perl(bytes)",
+      "perl(constant)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(vars)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Data::Dumper)",
+      "perl(Encode)",
+      "perl(Math::BigInt) >= 1.997",
+      "perl(POSIX)",
+      "perl(Time::Local)",
+      "perl(utf8)",
+      "perl-Convert-ASN1 = 0.34-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Convert-ASN1@0.34-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ff07b3f605f116b356d171c101047ff096e9a013a8bdc1982617ce27e8f68c6b",
+  "metadata_format": 2,
+  "package_dir": "perl-Convert-ASN1",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Convert-ASN1.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Convert-ASN1-0.34.tar.gz",
+        "gost12": "c72e9ddb593e580a959994c75f88201c15b174bc6d7e661d75ac8bed6a5ddad0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Convert-ASN1-0.34.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Convert-ASN1-0.34.tar.gz",
+        "sha256": "a628d7c9d390568fb76359975fa03f626ce57f10dc17980e8e3587d7713e4ee7",
+        "size": 79762,
+        "token": "https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Convert-ASN1-0.34.tar.gz",
+        "wanted": "Convert-ASN1-0.34.tar.gz"
+      },
+      {
+        "dst_name": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+        "gost12": "37281942f8ae08e0ac7cc3504859a937c99b36b048b0718cfd30c95b4ec05e28",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Convert-ASN1/raw/rawhide/f/Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+        "sha256": "7236bb3b83bc3b076095ca7cf8fa008b9d18b59056ce0203cbdd8f9fdf6f54c9",
+        "size": 1575,
+        "token": "https://src.fedoraproject.org/rpms/perl-Convert-ASN1/raw/rawhide/f/Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+        "wanted": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.34-1",
+    "gost12": "537a12a9d7ea1899feebf6f3a5d967d9cf9cadde0973513ae75fd5a76c04cc6d",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Convert-ASN1",
+    "preprocessed_sha256": "c0b04700acee2f97218399a66aaa55a8e1f3001e0d2add57af419d5a0811ffa9",
+    "release": "1",
+    "sha256": "a5f46e533a4f4b0fe5d4babb556080601b93b452503c5b94d612754b2ff23bb2",
+    "summary": "ASN.1 encode/decode library",
+    "url": "https://metacpan.org/release/Convert-ASN1",
+    "version": "0.34"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

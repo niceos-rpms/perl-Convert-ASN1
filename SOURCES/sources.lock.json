@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "Convert-ASN1-0.34.tar.gz",
+      "gost12": "c72e9ddb593e580a959994c75f88201c15b174bc6d7e661d75ac8bed6a5ddad0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Convert-ASN1-0.34.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Convert-ASN1-0.34.tar.gz",
+      "sha256": "a628d7c9d390568fb76359975fa03f626ce57f10dc17980e8e3587d7713e4ee7",
+      "size": 79762,
+      "token": "https://cpan.metacpan.org/authors/id/T/TI/TIMLEGGE/Convert-ASN1-0.34.tar.gz",
+      "wanted": "Convert-ASN1-0.34.tar.gz"
+    },
+    {
+      "dst_name": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+      "gost12": "37281942f8ae08e0ac7cc3504859a937c99b36b048b0718cfd30c95b4ec05e28",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Convert-ASN1/raw/rawhide/f/Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+      "sha256": "7236bb3b83bc3b076095ca7cf8fa008b9d18b59056ce0203cbdd8f9fdf6f54c9",
+      "size": 1575,
+      "token": "https://src.fedoraproject.org/rpms/perl-Convert-ASN1/raw/rawhide/f/Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch",
+      "wanted": "Convert-ASN1-0.27-Use-temporary-output-files-for-tests.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Convert-ASN1",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.34-1",
+    "name": "perl-Convert-ASN1",
+    "release": "1",
+    "version": "0.34"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Convert-ASN1.spec",
+    "gost12": "537a12a9d7ea1899feebf6f3a5d967d9cf9cadde0973513ae75fd5a76c04cc6d",
+    "preprocessed_sha256": "c0b04700acee2f97218399a66aaa55a8e1f3001e0d2add57af419d5a0811ffa9",
+    "sha256": "a5f46e533a4f4b0fe5d4babb556080601b93b452503c5b94d612754b2ff23bb2"
+  }
+}
